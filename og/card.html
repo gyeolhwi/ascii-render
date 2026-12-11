@@ -1,0 +1,53 @@
+<!doctype html>
+<!-- 링크 미리보기 카드(public/og.png)의 원본. 고친 뒤 아래 명령으로 다시 찍는다.
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars --window-size=1200,630 --screenshot=public/og.png og/card.html -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #111; }
+      body { display: grid; place-items: center; font-family: ui-monospace, Menlo, Consolas, monospace; }
+      .snow { position: absolute; inset: 0; margin: 0; padding: 14px 0 0 20px; color: #5d6b7c; font: bold 26px/1.5 ui-monospace, Menlo, monospace; white-space: pre; }
+      .terminal { position: relative; width: 900px; background: #1e1e1e; border: 2px solid #3a3a3a; border-radius: 18px; box-shadow: 0 24px 80px #000c; overflow: hidden; }
+      .bar { display: flex; align-items: center; gap: 13px; padding: 18px 22px; background: #2d2d2d; }
+      .bar i { width: 20px; height: 20px; border-radius: 50%; background: #28c840; }
+      .bar i:nth-child(1) { background: #ff5f57; }
+      .bar i:nth-child(2) { background: #febc2e; }
+      .bar span { flex: 1; margin-right: 86px; text-align: center; color: #aaa; font: 22px system-ui, sans-serif; }
+      .body { display: flex; align-items: center; gap: 40px; padding: 34px 44px 40px; }
+      pre { margin: 0; color: #f3d9a4; font: bold 26px/1.2 ui-monospace, Menlo, monospace; }
+      .text { color: #eee; font-size: 30px; line-height: 1.7; white-space: nowrap; }
+      .text b { color: #5af78e; }
+      .text small { display: block; color: #999; font-size: 24px; }
+      .cursor { display: inline-block; width: 16px; height: 32px; margin-left: 6px; background: #ccc; vertical-align: text-bottom; }
+    </style>
+  </head>
+  <body>
+    <div class="snow">  *        .      *            .         *       .        *      .       *
+       .         *        .                  .          *              .
+ .           *        .          *     .            .        *     .       .
+      *                                                               *
+  .       .                                                       .        *
+       *                                                              .
+ *          .                                                    *       .
+     .                                                                *
+  *       *                                                       .        .
+       .                                                              *
+ .          *                                                    .       *
+      *        .      *         .        *      .         *        .
+   .       *         .      *        .       *       .        *       .    *</div>
+    <div class="terminal">
+      <div class="bar"><i></i><i></i><i></i><span>letter — zsh</span></div>
+      <div class="body">
+        <pre> _____________________
+|\                   /|
+| \                 / |
+|  \      &lt;3       /  |
+|   \_____________/   |
+|                     |
+|_____________________|</pre>
+        <div class="text">You have 1 new letter.<small>~ % <b>open</b> letter<span class="cursor"></span></small></div>
+      </div>
+    </div>
+  </body>
+</html>

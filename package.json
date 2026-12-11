@@ -1,0 +1,18 @@
+{
+  "name": "ascii-render",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "node --test && vite build && rsync -az --delete dist/ aws-ubuntu-1:services/ascii-render/dist/",
+    "tree": "node src/cli.ts",
+    "tree2": "node src/cli.ts '미정이 메리크리스마스'",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "vite": "^8.4.2"
+  }
+}

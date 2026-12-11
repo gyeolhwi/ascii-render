@@ -1,0 +1,19 @@
+# 서버 위치: ~/services/ascii-render/compose.yml
+# dist/ 폴더를 nginx로 그대로 서빙한다. 외부 연결은 _proxy(Caddy)가 proxy 네트워크로 한다.
+services:
+  web:
+    image: nginx:alpine
+    restart: unless-stopped
+    volumes:
+      - ./dist:/usr/share/nginx/html:ro
+    mem_limit: 64m
+    logging:
+      options:
+        max-size: 10m
+        max-file: "3"
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
